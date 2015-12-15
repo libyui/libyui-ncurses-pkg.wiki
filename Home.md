@@ -112,7 +112,7 @@ More details about implementation (reported bugs and solutions) are available he
 
 **Files and Variables**
 
-On openSUSE Leap42.1, Tumbleweed, SLES-12-SP1 the text mode and the Qt UI of the Software Management share configuration files and options:
+From openSUSE Leap42.1, Tumbleweed, SLES-12-SP1 on, the text mode and the Qt UI of the Software Management share configuration files and options:
 
 '/etc/sysconfig/yast2'        
 
