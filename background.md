@@ -31,11 +31,11 @@ QT UI:
 The options "Allow Vendor Change" and "Cleanup when deleting" are not saved any longer (were saved from QT UI) because it's not recommended to change the libyzpp default "no" of these options (see comment in /etc/zypp/zypp.conf).
 These options can be changed in UIs but are reset to zypp.conf settings for next run of the Package Selector.
 
-```sh   
+< 
 /etc/zypp/zypp.conf:  solver.allowVendorChange, solver.cleanupdepsOnRemove
                       read from UIs to get initial value
-UI settings are not saved (neither in typp.conf nor in /etc/sysconfig/yast2)
-```
+UI settings are not saved (neither in zypp.conf nor in /etc/sysconfig/yast2)
+>
 
 SLES-12 Release Notes:
      https://www.suse.com/releasenotes/x86_64/SUSE-SLES/12/#Packages
