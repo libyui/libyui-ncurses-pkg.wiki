@@ -81,5 +81,6 @@ SLES-12-SP1 Release notes:
    and if any of them are missing, some functionality of the patterns may 
    not be available. 
 ```
-   (bnc#797304 don't install recommends for minimal pattern, fate #318099 Possibility to install with "no recommends")
+
+Related bugs/feature: [boo#900853 YaST package manager not respecting "installRecommends=no"](https://bugzilla.suse.com/show_bug.cgi?id=900853), [bnc#797304 Don't install recommends for minimal pattern](https://bugzilla.suse.com/show_bug.cgi?id=797304), [fate #318099 Possibility to install with "no recommends](https://fate.suse.com/318099)
 
