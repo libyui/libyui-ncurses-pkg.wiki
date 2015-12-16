@@ -82,5 +82,9 @@ SLES-12-SP1 Release notes:
    not be available. 
 ```
 
-Related bugs/feature: [boo#900853 YaST package manager not respecting "installRecommends=no"](https://bugzilla.suse.com/show_bug.cgi?id=900853), [bnc#797304 Don't install recommends for minimal pattern](https://bugzilla.suse.com/show_bug.cgi?id=797304), [fate #318099 Possibility to install with "no recommends](https://fate.suse.com/318099)
+Related bugs/feature: 
+* YaST package manager not respecting "installRecommends=no"][boo#900853](https://bugzilla.suse.com/show_bug.cgi?id=900853)
+* Qt package installation should ignore recommended packages for already installed [boo#902394](https://bugzilla.suse.com/show_bug.cgi?id=902394)
+* Don't install recommends for minimal pattern [bnc#797304](https://bugzilla.suse.com/show_bug.cgi?id=797304)
+* Possibility to install with "no recommends [fate #318099](https://fate.suse.com/318099)
 
