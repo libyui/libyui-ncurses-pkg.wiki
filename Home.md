@@ -89,7 +89,11 @@ As for the _Allow vendor change_ option the setting isn't stored to prevent from
 
 **Note** When doing a _Cleanup when deleting packages_ the **Automatic changes** dialog should be checked carefully to see whether still wanted packages are selected for removal (possibly change the package status here). 
 
-**4. Installation of packages for already installed packages**
+**4. System verification
+Verify the system means that the dependencies (required packages as well as conflicts/obsoletes) for all packages installed on the system are checked. Missing required packages are selected for installation and conflicts are shown.
+This check is _OFF_ by default. It can be switched _ON_ in _Options_ menu; the setting is stored in /etc/sysconfig/yast2.
+
+**5. Installation of packages for already installed packages**
 
 The scenario here mostly applies to the installation of hardware dependent packages from an external repository where e.g. new drivers are available. Adding a new repository doesn't automatically trigger a dependency solver run.
 Installation of new hardware dependent packages (also applies for language packages) for packages already installed on your system has to be done manually by using _Install All Matching Recommended Packages_ in _Extras_ menu. This action correlates to execution of the command 'zypper inr'.
