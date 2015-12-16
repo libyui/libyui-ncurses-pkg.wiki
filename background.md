@@ -37,8 +37,8 @@ These options can be changed in UIs but are reset to zypp.conf settings for next
 UI settings are not saved (neither in zypp.conf nor in /etc/sysconfig/yast2)
 ```
 This changed behaviour led to new bug reports:
-[bsc#954117](https://bugzilla.suse.com/show_bug.cgi?id=954117), [bsc#948134](https://bugzilla.novell.com
-/show_bug.cgi?id=948134)
+[bsc#954117](https://bugzilla.suse.com/show_bug.cgi?id=954117),
+[bsc#948134](https://bugzilla.novell.com/show_bug.cgi?id=948134)
 
 
 ***
