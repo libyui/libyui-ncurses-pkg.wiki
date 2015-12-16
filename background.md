@@ -34,7 +34,7 @@ These options can be changed in UIs but are reset to zypp.conf settings for next
 ```sh   
 /etc/zypp/zypp.conf:  solver.allowVendorChange, solver.cleanupdepsOnRemove
                       read from UIs to get initial value
-UI settings aren't saved here nor in /etc/sysconfig/yast2
+UI settings are not saved (neither in typp.conf nor in /etc/sysconfig/yast2)
 ```
 
 SLES-12 Release Notes:
