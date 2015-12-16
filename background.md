@@ -36,9 +36,15 @@ These options can be changed in UIs but are reset to zypp.conf settings for next
                       read from UIs to get initial value
 UI settings are not saved (neither in zypp.conf nor in /etc/sysconfig/yast2)
 ```
+This changed behaviour led to new bug reports:
+[bsc#954117](https://bugzilla.suse.com/show_bug.cgi?id=954117), [bsc#948134](https://bugzilla.novell.com
+/show_bug.cgi?id=948134)
 
-SLES-12 Release Notes:
-     https://www.suse.com/releasenotes/x86_64/SUSE-SLES/12/#Packages
+
+***
+Related Release Notes:
+
+[SLES-12 Release Notes](https://www.suse.com/releasenotes/x86_64/SUSE-SLES/12/#Packages)
 ```sh
   2.1.1
   When adding a module repository such as Public Cloud the graphical 
@@ -51,8 +57,7 @@ SLES-12 Release Notes:
   ("Install Recommended Packages for Already Installed Packages" is deactivated).
 ```
 
-SLES-12-SP1 Release notes:
-      https://www.suse.com/releasenotes/x86_64/SUSE-SLES/12-SP1/
+[SLES-12-SP1 Release Notes](https://www.suse.com/releasenotes/x86_64/SUSE-SLES/12-SP1/)
 ```sh
    3.2.2
    YaST Qt packager UI no longer defaults to installing recommended packages
