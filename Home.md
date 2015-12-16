@@ -89,7 +89,8 @@ As for the _Allow vendor change_ option the setting isn't stored to prevent from
 
 **Note** When doing a _Cleanup when deleting packages_ the **Automatic changes** dialog should be checked carefully to see whether still wanted packages are selected for removal (possibly change the package status here). 
 
-**4. System verification
+**4. System verification**
+
 Verify the system means that the dependencies (required packages as well as conflicts/obsoletes) for all packages installed on the system are checked. Missing required packages are selected for installation and conflicts are shown.
 This check is _OFF_ by default. It can be switched _ON_ in _Options_ menu; the setting is stored in /etc/sysconfig/yast2.
 
