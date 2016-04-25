@@ -25,12 +25,15 @@ Use the YaST Upgrade workflow to upgrade your system:
 Boot your machine (from DVD) and choose 'Upgrade' on installation screen
 ```
 [Distribution Upgrade](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-16-upgrading-the-system-and-system-changes#sec.upgrade.yast)
+[Distribution Upgrade new](https://doc.opensuse.org/documentation/leap/startup/html/book.opensuse.startup/cha.update.osuse.html#sec.update.suselinux)
 
 Or use the command line tool **zypper**
 ```sh
 'zypper dup'
 ```
-See [Upgrade with zypper](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-16-upgrading-the-system-and-system-changes#sec.update.zypper) and
+See [Upgrade with zypper](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-16-upgrading-the-system-and-system-changes#sec.update.zypper)
+
+[UPgrade new](https://en.opensuse.org/openSUSE:Tumbleweed_installation) and
 [Living on Tumbleweed](https://discourse.nordisch.org/t/living-on-tumbleweed/379)
 
 ## Update/install/delete individual packages
