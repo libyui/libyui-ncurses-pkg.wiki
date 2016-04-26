@@ -1,7 +1,7 @@
 # Package handling overview
 
 The installation of packages is involved in several tasks, means different scenarios like installing a new system, upgrade a distribution or handle individual packages. Using the appropriate YaST module resp. the option meant for a specific task ensures a proper solution.  
-See also [Managing and updating Software](https://doc.opensuse.org/documentation/leap/startup/html/book.opensuse.startup/part.reference.software.html)
+See also [Managing and Updating Software](https://doc.opensuse.org/documentation/leap/startup/html/book.opensuse.startup/part.reference.software.html)
 
 ## Online Update
 
