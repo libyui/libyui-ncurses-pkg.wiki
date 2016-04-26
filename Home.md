@@ -14,7 +14,7 @@ QT UI:     Application Menu YaST
 
 ncurses UI: 'yast online-update' 
 ```
-[YaST Online Update](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-6-yast-online-update)
+[YaST Online Update](https://doc.opensuse.org/documentation/leap/startup/html/book.opensuse.startup/cha.onlineupdate.you.html)
 
 ## Upgrade
 
@@ -24,7 +24,7 @@ Use the YaST Upgrade workflow to upgrade your system:
 ```sh
 Boot your machine (from DVD) and choose 'Upgrade' on installation screen
 ```
-See [Distribution Upgrade](https://doc.opensuse.org/documentation/leap/startup/html/book.opensuse.startup/cha.update.osuse.html#sec.update.suselinux)
+[Distribution Upgrade](https://doc.opensuse.org/documentation/leap/startup/html/book.opensuse.startup/cha.update.osuse.html#sec.update.suselinux)
 
 Or use the command line tool **zypper**
 ```sh
