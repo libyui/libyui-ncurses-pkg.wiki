@@ -47,8 +47,7 @@ The YaST Software Management (the Package Selector) is the tool for:
   ncurses UI: 'yast sw_single'
 ```  
 See [Install/Remove Software](https://doc.opensuse.org/documentation/leap/startup/html/book.opensuse.startup/cha.y2.sw.html)
-and 
-[Using Qt Software Management](https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.qt)
+
 
 #### Use cases for the YaST Software Management:
 
