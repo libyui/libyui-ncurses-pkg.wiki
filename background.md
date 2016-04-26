@@ -1,5 +1,5 @@
 **YaST gtk**
-The YaST gtk front end isn't supported any longer, see yast-yast2/commit.
+The YaST gtk front end isn't supported any longer, see [yast-yast2/commit](https://github.com/yast/yast-yast2/commit/54939c5367a9068f9e0bc2348746d6966cbdc016).
 
 For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs reported concerning the Software Managemant UIs:
 
