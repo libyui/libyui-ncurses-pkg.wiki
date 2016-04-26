@@ -106,12 +106,9 @@ All settings, options, actions described above are also available in text mode U
 
 ![Text mode Dependencies menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/ncurses_dependencies.png)
 
-**Hint** The YaST gtk front end isn't supported any longer, see [yast-yast2/commit](https://github.com/yast/yast-yast2/commit/54939c5367a9068f9e0bc2348746d6966cbdc016).
-
-More details about implementation (reported bugs and solutions) are available here: [More details]( https://github.com/libyui/libyui-ncurses-pkg/wiki/background). 
+**Hint** The YaST gtk front end isn't supported any longer
 
 ***
-
 
 **Files and Variables**
 
