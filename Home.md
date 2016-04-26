@@ -78,8 +78,6 @@ Therefore the related option _Allow vendor change_ in _Options_ menu is _OFF_ by
 
  ![Options menu](https://github.com/gabi2/libyui-ncurses-pkg/wiki/images/vendorchange.png)
 
-See also [Package Update](https://activedoc.opensuse.org/de/node/1068#sec.y2.sw.gtk.update)
-
 **3. Remove a package**
 
 Removing a package from the system by default doesn't remove all depending packages because this can easily lead to a loss of packages which are still wanted on the system or even needed (e.g. a script is used by some application). The removal of all depending packages, a "cleanup" means that the package library marks those packages which were installed automatically (because required or recommended by the package) for removal.   
