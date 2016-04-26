@@ -24,8 +24,7 @@ Use the YaST Upgrade workflow to upgrade your system:
 ```sh
 Boot your machine (from DVD) and choose 'Upgrade' on installation screen
 ```
-[Distribution Upgrade](https://activedoc.opensuse.org/book/opensuse-start-up/chapter-16-upgrading-the-system-and-system-changes#sec.upgrade.yast)
-[Distribution Upgrade new](https://doc.opensuse.org/documentation/leap/startup/html/book.opensuse.startup/cha.update.osuse.html#sec.update.suselinux)
+[Distribution Upgrade](https://doc.opensuse.org/documentation/leap/startup/html/book.opensuse.startup/cha.update.osuse.html#sec.update.suselinux)
 
 Or use the command line tool **zypper**
 ```sh
