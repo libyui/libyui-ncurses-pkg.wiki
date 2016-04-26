@@ -1,3 +1,7 @@
+* YaST gtk 
+The YaST gtk front end isn't supported any longer, see yast-yast2/commit.
+
+' Related bugs
 For former distributions, openSUSE13.2, SLES-12 we had several issues/bugs reported concerning the Software Managemant UIs:
 
 * YaST Qt package selector UI has installed recommended packages for already installed packages by default [bnc#902394](https://bugzilla.suse.com/show_bug.cgi?id=902394) which led to behaviour that many unwanted packages got installed.
