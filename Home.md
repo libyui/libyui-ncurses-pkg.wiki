@@ -10,7 +10,7 @@ Get updates for packages from the SUSE update repository, like bug- and security
 Use _YaST Online Update_ for this task:
 
 ```sh
-QT UI:     Application Menu YaST
+Qt UI:     Application Menu YaST
   	      	   Online Update
 
 ncurses UI: 'yast online-update' 
@@ -42,7 +42,7 @@ remove unwanted ones or update certain packages.
 The YaST Software Management (the Package Selector) is the tool for: 
 
 ```sh
-  QT UI: Application Menu YaST
+  Qt UI: Application Menu YaST
  	       	    Software Management
  
   ncurses UI: 'yast sw_single'
